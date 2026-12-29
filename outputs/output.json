@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-29T13:16:28.689950+00:00",
+  "total_domains": 3,
+  "succeeded": 3,
+  "partial": 0,
+  "failed": 0,
+  "total_tokens": 19016,
+  "total_estimated_cost_usd": 0.006618,
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "scraped_at": "2026-12-29T13:09:27.358600+00:00",
+      "company_name": "Postman",
+      "company_overview": "Postman is a leading API platform that simplifies every stage of the API lifecycle, from design and testing to mocking and monitoring. It enables developers and teams to collaborate effectively while accelerating API engineering and AI agent integration.",
+      "target_audience_icp": "Software engineers, API developers, QA testers, engineering teams, and enterprise organizations building or using APIs.",
+      "contact_emails": [
+        "info@postman.com",
+        "help@postman.com",
+        "accommodations@postman.com",
+        "info-jp@postman.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO & Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+          "source": "website"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+          "source": "website"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
+          "source": "website"
+        }
+      ],
+      "data_confidence_score": 0.95,
+      "confidence_reasoning": "Comprehensive profile grounded in provided text, including core overview, ICP, verified contact emails, and key leadership with exact LinkedIn URLs.",
+      "search_enrichment_used": false,
+      "search_provider": null,
+      "token_usage": {
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 6135,
+        "completion_tokens": 269,
+        "total_tokens": 7395,
+        "estimated_cost_usd": 0.002513
+      },
+      "crawl_stats": {
+        "pages_attempted": 6,
+        "pages_succeeded": 6,
+        "total_raw_html_chars": 1993683,
+        "total_cleaned_chars": 22552,
+        "token_reduction_pct": 98.9,
+        "discovered_emails_regex": [
+          "info@postman.com",
+          "help@postman.com",
+          "accommodations@postman.com",
+          "info-jp@postman.com"
+        ],
+        "discovered_linkedin_urls": [
+          "https://www.linkedin.com/in/abhinavasthana",
+          "https://www.linkedin.com/in/ankit-sobti",
+          "https://www.linkedin.com/in/abhijitkane"
+        ],
+        "pages": [
+          {
+            "url": "https://www.postman.com/",
+            "status_code": 200,
+            "title": "API engineering for your agents",
+            "raw_html_chars": 428219,
+            "cleaned_text_chars": 3411,
+            "warning": null
+          },
+          {
+            "url": "https://www.postman.com/company/press-media/",
+            "status_code": 200,
+            "title": "Press and Media | Postman",
+            "raw_html_chars": 349749,
+            "cleaned_text_chars": 7930,
+            "warning": null
+          },
+          {
+            "url": "https://www.postman.com/company/about-postman/",
+            "status_code": 200,
+            "title": "About Postman",
+            "raw_html_chars": 314110,
+            "cleaned_text_chars": 3903,
+            "warning": null
+          },
+          {
+            "url": "https://www.postman.com/company/contact-sales/",
+            "status_code": 200,
+            "title": "Contact Our Sales Team & Get Started | Postman",
+            "raw_html_chars": 282341,
+            "cleaned_text_chars": 581,
+            "warning": null
+          },
+          {
+            "url": "https://www.postman.com/company/careers/",
+            "status_code": 200,
+            "title": "Careers | Postman",
+            "raw_html_chars": 316461,
+            "cleaned_text_chars": 5546,
+            "warning": null
+          },
+          {
+            "url": "https://www.postman.com/company/contact-us/",
+            "status_code": 200,
+            "title": "Contact Us | Postman",
+            "raw_html_chars": 302803,
+            "cleaned_text_chars": 1181,
+            "warning": null
+          }
+        ]
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "scraped_at": "2026-12-29T13:12:41.128691+00:00",
+      "company_name": "Supabase",
+      "company_overview": "Supabase is an open-source Postgres development platform that provides backend capabilities including databases, authentication, instant APIs, edge functions, storage, and real-time data synchronization. It allows developers and enterprises to rapidly build production-grade applications and seamlessly scale to millions of users.",
+      "target_audience_icp": "Software engineers, app developers, SaaS founders, AI builders, and enterprise engineering teams seeking a scalable, open-source backend and database solution.",
+      "contact_emails": [
+        "security@supabase.com",
+        "privacy@supabase.com",
+        "legal@supabase.com",
+        "abuse@supabase.com",
+        "help-events@supabase.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": null,
+          "source": "website"
+        },
+        {
+          "name": "Paul Copplestone",
+          "role": "Co-Founder",
+          "linkedin_url": null,
+          "source": "website"
+        }
+      ],
+      "data_confidence_score": 0.9,
+      "confidence_reasoning": "High confidence due to extensive product details, pricing tiers, contact emails, compliance details, and leadership members directly present in the source text.",
+      "search_enrichment_used": false,
+      "search_provider": null,
+      "token_usage": {
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 5701,
+        "completion_tokens": 301,
+        "total_tokens": 6794,
+        "estimated_cost_usd": 0.002463
+      },
+      "crawl_stats": {
+        "pages_attempted": 6,
+        "pages_succeeded": 6,
+        "total_raw_html_chars": 1416947,
+        "total_cleaned_chars": 20871,
+        "token_reduction_pct": 98.5,
+        "discovered_emails_regex": [
+          "security@supabase.com",
+          "privacy@supabase.com",
+          "legal@supabase.com",
+          "abuse@supabase.com",
+          "help-events@supabase.com"
+        ],
+        "discovered_linkedin_urls": [],
+        "pages": [
+          {
+            "url": "https://supabase.com/",
+            "status_code": 200,
+            "title": "Supabase | The Postgres Development Platform",
+            "raw_html_chars": 406481,
+            "cleaned_text_chars": 3786,
+            "warning": null
+          },
+          {
+            "url": "https://supabase.com/company",
+            "status_code": 200,
+            "title": "One of the world's fastest-growing open source communities | Supabase",
+            "raw_html_chars": 211112,
+            "cleaned_text_chars": 2385,
+            "warning": null
+          },
+          {
+            "url": "https://supabase.com/contact-us",
+            "status_code": 200,
+            "title": "Contact Us | Supabase",
+            "raw_html_chars": 100582,
+            "cleaned_text_chars": 1388,
+            "warning": null
+          },
+          {
+            "url": "https://supabase.com/contact/sales",
+            "status_code": 200,
+            "title": "Contact Sales & Request a Demo | Supabase",
+            "raw_html_chars": 128425,
+            "cleaned_text_chars": 1401,
+            "warning": null
+          },
+          {
+            "url": "https://supabase.com/pricing",
+            "status_code": 200,
+            "title": "Pricing & Fees | Supabase",
+            "raw_html_chars": 432786,
+            "cleaned_text_chars": 8000,
+            "warning": null
+          },
+          {
+            "url": "https://supabase.com/security",
+            "status_code": 200,
+            "title": "Security at Supabase",
+            "raw_html_chars": 137561,
+            "cleaned_text_chars": 3911,
+            "warning": null
+          }
+        ]
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "scraped_at": "2026-12-29T13:14:28.335370+00:00",
+      "company_name": "Vapi",
+      "company_overview": "Vapi is an API-native developer platform designed for building, testing, and deploying real-time conversational voice AI agents at scale. The platform manages complex voice infrastructure, offering sub-500ms latency, enterprise-grade uptime, multi-model orchestrations, and seamless tool integrations.",
+      "target_audience_icp": "Developers, engineering teams, product managers, and enterprise organizations across industries such as healthcare, automotive, customer support, and logistics seeking to deploy conversational voice AI agents.",
+      "contact_emails": [],
+      "key_leadership": [],
+      "data_confidence_score": 0.7,
+      "confidence_reasoning": "Extensive company overview, pricing structure, feature details, and customer use cases were extracted, but direct contact emails and executive leadership names were not explicitly listed.",
+      "search_enrichment_used": false,
+      "search_provider": null,
+      "token_usage": {
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3850,
+        "completion_tokens": 195,
+        "total_tokens": 4827,
+        "estimated_cost_usd": 0.001642
+      },
+      "crawl_stats": {
+        "pages_attempted": 6,
+        "pages_succeeded": 6,
+        "total_raw_html_chars": 12974287,
+        "total_cleaned_chars": 14504,
+        "token_reduction_pct": 99.9,
+        "discovered_emails_regex": [],
+        "discovered_linkedin_urls": [],
+        "pages": [
+          {
+            "url": "https://vapi.ai/",
+            "status_code": 200,
+            "title": "Vapi - Build Advanced Voice AI Agents",
+            "raw_html_chars": 4585118,
+            "cleaned_text_chars": 2964,
+            "warning": null
+          },
+          {
+            "url": "https://vapi.ai/pricing",
+            "status_code": 200,
+            "title": "Vapi - Build Advanced Voice AI Agents",
+            "raw_html_chars": 291048,
+            "cleaned_text_chars": 3341,
+            "warning": null
+          },
+          {
+            "url": "https://vapi.ai/sales",
+            "status_code": 200,
+            "title": "Contact Sales - VAPI",
+            "raw_html_chars": 325686,
+            "cleaned_text_chars": 767,
+            "warning": null
+          },
+          {
+            "url": "https://vapi.ai/careers",
+            "status_code": 200,
+            "title": "VAPI - Careers",
+            "raw_html_chars": 264346,
+            "cleaned_text_chars": 2624,
+            "warning": null
+          },
+          {
+            "url": "https://vapi.ai/customers",
+            "status_code": 200,
+            "title": "Vapi Customers",
+            "raw_html_chars": 265403,
+            "cleaned_text_chars": 1838,
+            "warning": null
+          },
+          {
+            "url": "https://vapi.ai/platform",
+            "status_code": 200,
+            "title": "Vapi - Build Advanced Voice AI Agents",
+            "raw_html_chars": 7242686,
+            "cleaned_text_chars": 2970,
+            "warning": null
+          }
+        ]
+      },
+      "warnings": [],
+      "errors": []
+    }
+  ]
+}
